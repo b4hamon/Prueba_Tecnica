@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Servicios y puntos de venta | Susuerte S.A.</title>
+  <meta name="description" content="Conoce todo lo que puedes hacer en un punto Susuerte, encuentra el más cercano y postúlate como aliado comercial.">
+  <meta name="theme-color" content="#1D3A8F">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a href="#inicio" class="logo" aria-label="Susuerte, ir al inicio">
+        Susuerte<span class="logo__star" aria-hidden="true">★</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="menu-toggle__bar" aria-hidden="true"></span>
+        <span class="visually-hidden">Abrir menú</span>
+      </button>
+      <nav aria-label="Principal">
+        <ul class="nav" id="menu-principal">
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#puntos">Puntos de venta</a></li>
+          <li><a href="#aliado" class="nav__cta">Sé nuestro aliado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+      <div class="container hero__inner">
+        <h1>Todo lo que necesitas, en un punto Susuerte</h1>
+        <p class="hero__sub">Juega, paga, recarga y envía dinero cerca de ti.</p>
+        <a href="#puntos" class="btn btn--accent btn--lg" data-focus="#municipio">Encuentra tu punto</a>
+      </div>
+    </section>
+
+    <!-- SERVICIOS -->
+    <section class="section" id="servicios" aria-labelledby="servicios-titulo">
+      <div class="container">
+        <h2 id="servicios-titulo">Nuestros servicios</h2>
+        <p class="section__lead">Mucho más que chance: todo esto lo encuentras en un punto Susuerte.</p>
+
+        <div class="filters" role="group" aria-label="Filtrar servicios por categoría" id="filtros"></div>
+
+        <p class="visually-hidden" aria-live="polite" id="servicios-estado"></p>
+        <ul class="cards" id="lista-servicios">
+          <li class="loading">Cargando servicios…</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PUNTOS DE VENTA -->
+    <section class="section section--alt" id="puntos" aria-labelledby="puntos-titulo">
+      <div class="container">
+        <h2 id="puntos-titulo">Encuentra tu punto de venta</h2>
+        <p class="section__lead">Elige tu municipio para ver los puntos, sus horarios y los servicios disponibles.</p>
+
+        <div class="search">
+          <label for="municipio">Municipio</label>
+          <select id="municipio" name="municipio-busqueda">
+            <option value="">Todos los municipios</option>
+          </select>
+        </div>
+
+        <p class="results-count" aria-live="polite" id="puntos-estado"></p>
+        <ul class="points" id="lista-puntos">
+          <li class="loading">Cargando puntos de venta…</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- FORMULARIO ALIADO -->
+    <section class="section" id="aliado" aria-labelledby="aliado-titulo">
+      <div class="container container--narrow">
+        <h2 id="aliado-titulo">Sé nuestro aliado</h2>
+        <p class="section__lead">¿Quieres ser asesor o aliado comercial de Susuerte? Déjanos tus datos y te contactamos.</p>
+
+        <div class="alert alert--success" role="status" id="form-ok" hidden></div>
+
+        <form id="form-aliado" class="form" novalidate>
+          <p class="form__note">Todos los campos son obligatorios.</p>
+
+          <div class="field">
+            <label for="nombre">Nombre completo</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" aria-describedby="nombre-error">
+            <p class="field__error" id="nombre-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="cedula">Cédula</label>
+            <input id="cedula" name="cedula" type="text" inputmode="numeric" maxlength="10" aria-describedby="cedula-ayuda cedula-error">
+            <p class="field__help" id="cedula-ayuda">Solo números, entre 6 y 10 dígitos.</p>
+            <p class="field__error" id="cedula-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="municipio-form">Municipio</label>
+            <select id="municipio-form" name="municipio" aria-describedby="municipio-form-error">
+              <option value="">Selecciona tu municipio</option>
+            </select>
+            <p class="field__error" id="municipio-form-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" aria-describedby="correo-error">
+            <p class="field__error" id="correo-error"></p>
+          </div>
+
+          <div class="field">
+            <label for="celular">Celular</label>
+            <input id="celular" name="celular" type="tel" inputmode="numeric" maxlength="10" autocomplete="tel-national" aria-describedby="celular-ayuda celular-error">
+            <p class="field__help" id="celular-ayuda">10 dígitos, empieza por 3. Ejemplo: 3001234567</p>
+            <p class="field__error" id="celular-error"></p>
+          </div>
+
+          <fieldset class="field" aria-describedby="local-error">
+            <legend>¿Tienes local comercial?</legend>
+            <div class="radios">
+              <label class="radio"><input type="radio" name="local" value="si"> Sí</label>
+              <label class="radio"><input type="radio" name="local" value="no"> No</label>
+            </div>
+            <p class="field__error" id="local-error"></p>
+          </fieldset>
+
+          <div class="field">
+            <label class="checkbox">
+              <input type="checkbox" id="autorizacion" name="autorizacion" aria-describedby="autorizacion-error">
+              <span>Autorizo a Susuerte S.A. el tratamiento de mis datos personales de acuerdo con la Ley 1581 de 2012 y su política de tratamiento de datos.</span>
+            </label>
+            <p class="field__error" id="autorizacion-error"></p>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block">Enviar solicitud</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="logo logo--footer">Susuerte<span class="logo__star" aria-hidden="true">★</span></p>
+      <ul class="social" aria-label="Redes sociales">
+        <li><a href="#">Facebook</a></li>
+        <li><a href="#">Instagram</a></li>
+        <li><a href="#">YouTube</a></li>
+      </ul>
+      <p class="footer__warning"><strong>Juega con responsabilidad. Prohibida la venta a menores de 18 años.</strong></p>
+      <p class="footer__copy">© 2026 Susuerte S.A.</p>
+    </div>
+  </footer>
+</body>
+</html>
