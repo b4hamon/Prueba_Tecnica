@@ -1,0 +1,32 @@
+Formulario "Sé nuestro aliado" para Contact Form 7
+(Contacto > Añadir nuevo > título: Sé nuestro aliado > pegar en la pestaña "Formulario")
+
+<label> Nombre completo
+    [text* nombre autocomplete:name] </label>
+
+<label> Cédula (solo números, 6 a 10 dígitos)
+    [text* cedula minlength:6 maxlength:10 placeholder "Ej: 1053123456"] </label>
+
+<label> Municipio
+    [select* municipio first_as_label "Selecciona tu municipio" "Anserma" "Chinchiná" "La Dorada" "Manizales" "Riosucio" "Villamaría"] </label>
+
+<label> Correo electrónico
+    [email* correo autocomplete:email] </label>
+
+<label> Celular (10 dígitos, empieza por 3)
+    [tel* celular minlength:10 maxlength:10 placeholder "3001234567"] </label>
+
+¿Tienes local comercial?
+[radio local use_label_element default:0 "Sí" "No"]
+
+[acceptance autorizacion] Autorizo a Susuerte S.A. el tratamiento de mis datos personales de acuerdo con la Ley 1581 de 2012. [/acceptance]
+
+[submit "Enviar solicitud"]
+
+---------------------------------------------------------------------------
+Nota: Contact Form 7 valida obligatorios, formato de correo, longitud y la
+casilla de aceptación. Las reglas "solo números" en la cédula y "empieza por 3"
+en el celular no vienen por defecto; se pueden agregar con un pequeño filtro
+PHP (wpcf7_validate_text / wpcf7_validate_tel) o con el plugin
+"Contact Form 7 Conditional/Regex". En la versión con código (index.html)
+sí están implementadas.
