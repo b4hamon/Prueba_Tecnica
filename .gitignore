@@ -1,0 +1,11 @@
+# Configuración local del editor / asistente
+.claude/
+
+# Material original de la prueba (no es parte de la entrega)
+prueba-tecnica-practicantes/
+prueba-tecnica-practicantes.zip
+prueba-tecnica.pdf
+
+# Sistema
+.DS_Store
+Thumbs.db
