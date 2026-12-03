@@ -1,0 +1,12 @@
+[
+  { "id": 101, "nombre": "PV Cable Plaza", "municipio": "Manizales", "direccion": "Carrera 23 # 65-11 (ficticia)", "horario": "Lun a sáb 8:00 a. m. – 8:00 p. m.", "servicios": ["chance", "loteria", "baloto", "giros", "recaudos", "recargas", "soat"] },
+  { "id": 102, "nombre": "PV Centro Cra 23", "municipio": "Manizales", "direccion": "Carrera 23 # 21-40 (ficticia)", "horario": "Lun a dom 7:00 a. m. – 9:00 p. m.", "servicios": ["chance", "loteria", "raspa", "giros", "recaudos", "recargas"] },
+  { "id": 103, "nombre": "PV Chipre", "municipio": "Manizales", "direccion": "Calle 10 # 12-05 (ficticia)", "horario": "Lun a sáb 8:00 a. m. – 7:00 p. m.", "servicios": ["chance", "loteria", "recargas", "recaudos"] },
+  { "id": 104, "nombre": "PV Villamaría Plaza", "municipio": "Villamaría", "direccion": "Calle 7 # 5-20 (ficticia)", "horario": "Lun a sáb 8:00 a. m. – 7:00 p. m.", "servicios": ["chance", "loteria", "giros", "recargas"] },
+  { "id": 105, "nombre": "PV Parque Chinchiná", "municipio": "Chinchiná", "direccion": "Carrera 8 # 10-15 (ficticia)", "horario": "Lun a sáb 7:30 a. m. – 7:30 p. m.", "servicios": ["chance", "loteria", "baloto", "giros", "recaudos", "soat"] },
+  { "id": 106, "nombre": "PV Galería Chinchiná", "municipio": "Chinchiná", "direccion": "Calle 11 # 6-30 (ficticia)", "horario": "Lun a dom 6:00 a. m. – 6:00 p. m.", "servicios": ["chance", "raspa", "recargas", "recaudos"] },
+  { "id": 107, "nombre": "PV Centro La Dorada", "municipio": "La Dorada", "direccion": "Calle 14 # 3-45 (ficticia)", "horario": "Lun a sáb 8:00 a. m. – 8:00 p. m.", "servicios": ["chance", "loteria", "baloto", "giros", "recaudos", "recargas", "soat"] },
+  { "id": 108, "nombre": "PV Terminal La Dorada", "municipio": "La Dorada", "direccion": "Terminal de transportes, local 12 (ficticia)", "horario": "Lun a dom 6:00 a. m. – 9:00 p. m.", "servicios": ["chance", "giros", "recargas"] },
+  { "id": 109, "nombre": "PV Riosucio Centro", "municipio": "Riosucio", "direccion": "Carrera 6 # 9-12 (ficticia)", "horario": "Lun a sáb 8:00 a. m. – 6:00 p. m.", "servicios": ["chance", "loteria", "giros", "recaudos", "recargas"] },
+  { "id": 110, "nombre": "PV Anserma Parque", "municipio": "Anserma", "direccion": "Calle 9 # 4-18 (ficticia)", "horario": "Lun a sáb 8:00 a. m. – 6:00 p. m.", "servicios": ["chance", "loteria", "recargas", "soat"] }
+]

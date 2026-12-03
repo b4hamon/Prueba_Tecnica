@@ -1,0 +1,11 @@
+[
+  { "id": "chance", "nombre": "Chance", "categoria": "Juegos", "descripcion": "Juega tus números con los resultados de las loterías del país.", "nuevo": false },
+  { "id": "loteria", "nombre": "Lotería", "categoria": "Juegos", "descripcion": "Compra tu fracción o billete de las loterías de Colombia.", "nuevo": false },
+  { "id": "baloto", "nombre": "Baloto", "categoria": "Juegos", "descripcion": "Participa por el acumulado más grande del país.", "nuevo": false },
+  { "id": "raspa", "nombre": "Raspa y Listo", "categoria": "Juegos", "descripcion": "Raspa y descubre al instante si ganaste.", "nuevo": true },
+  { "id": "giros", "nombre": "Giros", "categoria": "Servicios financieros", "descripcion": "Envía y recibe dinero a cualquier parte del país de forma segura.", "nuevo": false },
+  { "id": "recaudos", "nombre": "Pago de servicios", "categoria": "Pagos y recaudos", "descripcion": "Paga agua, luz, gas, internet y más sin hacer filas.", "nuevo": false },
+  { "id": "recargas", "nombre": "Recargas y paquetes", "categoria": "Pagos y recaudos", "descripcion": "Recarga tu celular y compra paquetes de datos de todos los operadores.", "nuevo": false },
+  { "id": "soat", "nombre": "SOAT", "categoria": "Seguros", "descripcion": "Compra o renueva el SOAT de tu vehículo en minutos.", "nuevo": false },
+  { "id": "tecnologia", "nombre": "Tienda de tecnología", "categoria": "Servicios financieros", "descripcion": "Celulares y tecnología con facilidades de pago.", "nuevo": true }
+]
